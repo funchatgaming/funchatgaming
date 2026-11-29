@@ -45,6 +45,13 @@ jobs:
         run: npm run build
         env:
           GITHUB_ACTIONS: true
+          # Public, browser-safe values only (repository Variables, not Secrets).
+          # Never put the Supabase secret / service-role key here.
+          NEXT_PUBLIC_SUPABASE_URL: ${{ vars.NEXT_PUBLIC_SUPABASE_URL }}
+          NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY: ${{ vars.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY }}
+
+      - name: Check internal links and assets
+        run: npm run check:links
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3

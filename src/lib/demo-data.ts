@@ -28,12 +28,12 @@ export const overviewStats: StatItem[] = [
 
 export const analyticsSeries = [
   { label: "Mon", views: 32, subs: 12 },
-  { label: "Tue", views: 41, subs: 15 },
-  { label: "Wed", views: 38, subs: 14 },
-  { label: "Thu", views: 52, subs: 19 },
-  { label: "Fri", views: 61, subs: 22 },
-  { label: "Sat", views: 74, subs: 28 },
-  { label: "Sun", views: 68, subs: 25 },
+  { label: "Tue", views: 41, subs: 18 },
+  { label: "Wed", views: 38, subs: 11 },
+  { label: "Thu", views: 52, subs: 16 },
+  { label: "Fri", views: 61, subs: 27 },
+  { label: "Sat", views: 74, subs: 24 },
+  { label: "Sun", views: 68, subs: 33 },
 ];
 
 export const videos: VideoItem[] = [

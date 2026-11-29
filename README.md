@@ -20,6 +20,8 @@ npm run lint
 npm run typecheck
 npm test
 npm run build      # → out/
+npm run check:links  # verifies every internal link/asset in out/
+npm run verify     # all of the above in one go
 ```
 
 ## Docs
@@ -35,6 +37,7 @@ Next.js 16 (App Router) · React 19 · TypeScript strict · Tailwind CSS 4 · Su
 - Creator Studio: Overview, YouTube, Videos, Shorts, Upload, Calendar, Comments, Playlists, Live, Analytics, AI Studio, Social, Notifications, Settings
 - Admin: Overview, Users, Roles, Accounts, API Config, Quota, Audit Logs, Health, Settings
 - Dark/light themes, responsive layouts, charts, tables, loading/empty/disabled states
+- Supabase foundation wired in: live, read-only Auth health probe (Admin → System Health). No tables, queries or login yet.
 
 ## What does NOT work yet (by design)
 - No real authentication / OAuth / password handling
