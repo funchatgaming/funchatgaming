@@ -47,7 +47,7 @@ export default function HomePage() {
               <span className="h-3 w-3 rounded-full bg-red-500" />
               <span className="h-3 w-3 rounded-full bg-amber-500" />
               <span className="h-3 w-3 rounded-full bg-emerald-500" />
-              <span className="ml-3 rounded-md bg-muted px-3 py-1 font-mono text-xs text-muted-foreground">funchatgaming.github.io/funchatgaming/dashboard/</span>
+              <span className="ml-3 min-w-0 truncate rounded-md bg-muted px-3 py-1 font-mono text-xs text-muted-foreground">funchatgaming.github.io/funchatgaming/dashboard/</span>
             </div>
             <div className="grid gap-4 p-4 sm:p-6 lg:grid-cols-4">
               <div className="space-y-2 lg:col-span-1">

@@ -7,7 +7,7 @@ import { DonutChart } from "@/components/charts/donut-chart";
 export function AnalyticsOverview() {
   return (
     <div className="grid gap-5 lg:grid-cols-3">
-      <Card className="lg:col-span-2">
+      <Card className="min-w-0 lg:col-span-2">
         <CardHeader title="Views & subscribers" description="Last 7 days · demo data" />
         <CardContent>
           <LineChart data={analyticsSeries} />
@@ -26,7 +26,7 @@ export function AnalyticsOverview() {
           />
         </CardContent>
       </Card>
-      <Card className="lg:col-span-3">
+      <Card className="min-w-0 lg:col-span-3">
         <CardHeader title="Daily views" description="Bar view of the same demo week" />
         <CardContent>
           <BarChart data={analyticsSeries.map((item) => ({ label: item.label, value: item.views }))} />
