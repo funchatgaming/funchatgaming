@@ -38,8 +38,8 @@ export default function DocumentationPage() {
         <CardContent className="space-y-4">
           <h2 className="text-lg font-bold">Local development</h2>
           <pre className="overflow-x-auto rounded-xl bg-muted p-4 font-mono text-xs leading-relaxed sm:text-sm">{`# Prerequisites: Node.js 22, npm, Git
-git clone https://github.com/funchatgaming/funchatgaming.git
-cd funchatgaming
+git clone https://github.com/funchatgaming/funchatgaming.github.io.git
+cd funchatgaming.github.io
 npm install
 cp .env.example .env.local   # fill in Supabase keys when ready
 npm run dev                  # http://localhost:3000
@@ -51,10 +51,9 @@ npm test
 npm run build                # static export to out/`}</pre>
           <h2 className="pt-2 text-lg font-bold">GitHub Pages deployment</h2>
           <p className="text-sm leading-relaxed text-muted-foreground">
-            Push to <code className="rounded bg-muted px-1.5 py-0.5 font-mono text-xs">main</code> and GitHub Actions builds with{" "}
-            <code className="rounded bg-muted px-1.5 py-0.5 font-mono text-xs">GITHUB_ACTIONS=true</code>, which sets{" "}
-            <code className="rounded bg-muted px-1.5 py-0.5 font-mono text-xs">basePath: /funchatgaming</code>. The site publishes to{" "}
-            <code className="rounded bg-muted px-1.5 py-0.5 font-mono text-xs">https://funchatgaming.github.io/funchatgaming/</code>.
+            Push to <code className="rounded bg-muted px-1.5 py-0.5 font-mono text-xs">main</code> and GitHub Actions lints, tests and builds the static export.
+            The repository is a GitHub Pages <em>user site</em>, so it publishes to the domain root{" "}
+            <code className="rounded bg-muted px-1.5 py-0.5 font-mono text-xs">https://funchatgaming.github.io/</code> with no basePath.
             Enable Pages in Settings → Pages → GitHub Actions.
           </p>
           <h2 className="pt-2 text-lg font-bold">What Phase 1 does NOT do</h2>

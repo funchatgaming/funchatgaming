@@ -3,8 +3,8 @@ export const siteConfig = {
   tagline: "Creator Studio for Gamers & Streamers",
   description:
     "FUNCHATGAMING is a creator studio for gaming creators — manage videos, shorts, live streams, analytics and socials from one polished dashboard.",
-  url: "https://funchatgaming.github.io/funchatgaming/",
-  repo: "funchatgaming",
+  url: "https://funchatgaming.github.io/",
+  repo: "funchatgaming.github.io",
   version: "0.1.0-phase1",
   phase: "Phase 1 — Static Frontend Prototype (Demo Data)",
 } as const;

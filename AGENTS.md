@@ -10,7 +10,7 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 ## FUNCHATGAMING project rules
 
-- Brand: FUNCHATGAMING (repo: `funchatgaming`). Never reintroduce the old NEXVORA name.
+- Brand: FUNCHATGAMING (repo: `funchatgaming.github.io` — user site served from the domain root, no basePath). Never reintroduce the old NEXVORA name.
 - Phase 1 is static-only (`output: "export"`). No Server Actions, cookies, headers, redirects, rewrites, ISR, or dynamic routes without `generateStaticParams`.
 - All data is demo data — label it. Never fabricate successful connections or publishing.
 - Only `NEXT_PUBLIC_SUPABASE_URL` + `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` in frontend code. Never commit secrets.
