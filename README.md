@@ -5,7 +5,7 @@ Creator studio for gaming creators — videos, Shorts, live streams, analytics a
 > **Phase 1:** Static frontend prototype with clearly labelled demo data. No real logins, uploads, publishing or social integrations yet. Hosted on GitHub Pages (static only). Commercial launch requires a backend-capable host.
 
 ## Live site
-https://funchatgaming.github.io/funchatgaming/
+https://funchatgaming.github.io/
 
 ## Quick start
 ```bash

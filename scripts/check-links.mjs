@@ -10,7 +10,7 @@ import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { join, relative } from "node:path";
 
 const outDir = process.argv[2] ?? "out";
-const basePath = process.argv[3] ?? (process.env.GITHUB_ACTIONS === "true" ? "/funchatgaming" : "");
+const basePath = process.argv[3] ?? process.env.PAGES_BASE_PATH ?? ""; // user site → served from root
 
 if (!existsSync(outDir)) {
   console.error(`✗ ${outDir}/ not found — run "npm run build" first.`);

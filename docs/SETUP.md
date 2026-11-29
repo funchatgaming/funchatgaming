@@ -7,7 +7,7 @@
 
 ## Local development
 ```bash
-git clone https://github.com/funchatgaming/funchatgaming.git
+git clone https://github.com/funchatgaming/funchatgaming.github.io.git
 cd funchatgaming
 npm install
 cp .env.example .env.local   # fill in Supabase keys when ready
