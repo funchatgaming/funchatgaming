@@ -36,3 +36,35 @@ export function getSupabaseStatus(): { configured: boolean; urlHost: string } {
   }
   return { configured: isSupabaseConfigured(), urlHost };
 }
+
+/**
+ * Builds the public Auth health endpoint for a Supabase project URL.
+ * Returns null for empty or invalid URLs. Pure helper — unit tested.
+ */
+export function buildSupabaseHealthUrl(projectUrl: string): string | null {
+  if (!projectUrl) return null;
+  try {
+    const parsed = new URL(projectUrl);
+    if (parsed.protocol !== "https:" && parsed.protocol !== "http:") return null;
+    return `${parsed.origin}/auth/v1/health`;
+  } catch {
+    return null;
+  }
+}
+
+export type SupabaseProbeState = "not-configured" | "checking" | "online" | "offline";
+
+/**
+ * Real, read-only reachability probe (no auth, no data access).
+ * Calls the public Auth health endpoint with the publishable key.
+ */
+export async function probeSupabase(signal?: AbortSignal): Promise<Exclude<SupabaseProbeState, "checking">> {
+  const healthUrl = buildSupabaseHealthUrl(supabaseUrl);
+  if (!healthUrl || !supabaseKey) return "not-configured";
+  try {
+    const response = await fetch(healthUrl, { headers: { apikey: supabaseKey }, signal, cache: "no-store" });
+    return response.ok ? "online" : "offline";
+  } catch {
+    return "offline";
+  }
+}
