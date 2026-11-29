@@ -1,0 +1,21 @@
+-- FUNCHATGAMING — Initial schema (Phase 2 foundation, NOT applied in Phase 1)
+-- Phase 1 is a static prototype with demo data. Do not run this against a
+-- production project until authentication and RLS are fully designed.
+--
+-- Planned tables (Phase 2):
+--   profiles, channels, videos, shorts, playlists, comments,
+--   social_accounts, audit_logs, api_quotas
+--
+-- Security rules:
+--   * Enable Row Level Security on every table.
+--   * Browser uses ONLY the publishable key.
+--   * Secret/service-role key stays server-side (Edge Functions only).
+--   * OAuth client secrets live in Edge Function secrets, never in the repo.
+
+-- Example (do not apply blindly):
+-- create table public.profiles (
+--   id uuid primary key references auth.users (id) on delete cascade,
+--   display_name text not null,
+--   created_at timestamptz not null default now()
+-- );
+-- alter table public.profiles enable row level security;
